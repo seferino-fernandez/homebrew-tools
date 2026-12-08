@@ -16,8 +16,8 @@ class Rhood < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/seferino-fernandez/rhood-rs/releases/download/v0.3.0/rhood-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5cf0088006c959c2f37de34d76909753836c3dd1dfb38bb696e5c16be6982504"
+      url "https://github.com/seferino-fernandez/rhood-rs/releases/download/v0.3.2/rhood-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d1dc211de461ce5f2221d35f5154d0e0a2b0932274ea24f2e3295cc35d37ad39"
     end
     if Hardware::CPU.arm?
       url "https://github.com/seferino-fernandez/rhood-rs/releases/download/v0.3.0/rhood-aarch64-unknown-linux-gnu.tar.gz"

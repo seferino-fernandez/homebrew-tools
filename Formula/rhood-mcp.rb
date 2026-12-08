@@ -16,8 +16,8 @@ class RhoodMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/seferino-fernandez/rhood-rs/releases/download/v0.3.0/rhood-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "56f461f5bb11f11a228bd2798e6d3de507ac26073f73097ca343916b4e15409c"
+      url "https://github.com/seferino-fernandez/rhood-rs/releases/download/v0.3.2/rhood-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2a6b00adb93338798355428ddfbe2169efa3bd431867c1438bc42fe5d5c1f318"
     end
     if Hardware::CPU.arm?
       url "https://github.com/seferino-fernandez/rhood-rs/releases/download/v0.3.0/rhood-mcp-aarch64-unknown-linux-gnu.tar.gz"

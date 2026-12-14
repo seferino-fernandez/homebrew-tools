@@ -5,23 +5,23 @@ class Fontgres < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.0/fontgres-x86_64-apple-darwin.tar.gz"
-      sha256 "5a1d519d7356adfb9abd8c819ec7b7e0b563da684972d08d07cc70c9812d77f0"
+      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.1/fontgres-x86_64-apple-darwin.tar.gz"
+      sha256 "35e63937f582585e08f820bb11ff2e929213b87cac837d5ac68fa5dfeff4630d"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.0/fontgres-aarch64-apple-darwin.tar.gz"
-      sha256 "18e2a343c1bd3384b828ecc7ec70a6e6c7ca2a251ba668e20afaa38c2487c3d4"
+      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.1/fontgres-aarch64-apple-darwin.tar.gz"
+      sha256 "496906f99a656804c8cb3ad8aaa61c025b8256450a769f3a668b0d97f1f2bb71"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.0/fontgres-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6cb503555ceeef69683ad0206b0a54048c32b9ff8a2ea3be6ad4177125c454ac"
+      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.1/fontgres-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "62a76938c8e1a1a3624d98f5f986f9ff41fc1a2222c8cecf6f5309ed77054221"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.0/fontgres-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7ed7234986905caed74292fb3f35228ee43bdbc2ed146b9a3872d4050ad8b02d"
+      url "https://github.com/seferino-fernandez/fontgres/releases/download/v0.4.1/fontgres-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "69fae6b3af058be319f1a3f2cdc039939fa2b59044118bcb88805789fcad54c8"
     end
   end
 

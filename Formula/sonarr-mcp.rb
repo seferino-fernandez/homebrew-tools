@@ -1,30 +1,30 @@
 class SonarrMcp < Formula
   desc "MCP server exposing the Sonarr API"
   homepage "https://github.com/seferino-fernandez/sonarr-rs"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.0/sonarr-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "6048d4bdd39f06d8519a08ff538aa0962dbbf573218145c5c0e1f99a1a424eb4"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.1/sonarr-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "bec08dfc9fc7bfcfaf0e1d7ffd8b8ceca2ec64ce6364e8d69eaeff4066d05add"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.0/sonarr-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "d6d7c7cdbd7f9cc0573c0fec6137f67c3506820ce5f648797a891217cee80739"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.1/sonarr-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "06d490ceaef88e6423a4e17d04d7032b427df8c83f8054c715b9acf2b7f38018"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.0/sonarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a7ad20836cb7827af347857ff98f5efd348db0dc736a63ad844b9ed8011fb2a3"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.1/sonarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7db82d3e123f6cc3b0a1c16a9dc202cccf46dcff371f5ce2c45b2372a4a08079"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.0/sonarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4012067ce8bdfb9b7ce4da9d46fe8d5cee6e2962683f10e8719cf07115543fc7"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.1/sonarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4543d57d26434d4698c849e3e144a731fa35dcb0848fd87aa2cbbb508ecd2260"
     end
   end
 

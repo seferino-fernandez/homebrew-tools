@@ -1,28 +1,28 @@
 class ProfilarrMcp < Formula
   desc "MCP server exposing the Profilarr API"
   homepage "https://github.com/seferino-fernandez/profilarr-rs"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "d253add1a1e00aa78c34b0e8e2cc1ac2634f3a25b69b4aacdacaa06cbdf8c074"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "a2faf1481fcd31ac05a8d2fa3fe26612740c37136de90d5776a5defcb846f706"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "4fb157af233ca092ad50e3ae60b3d78389751498baf4ae8d0afccba12337f65a"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "4dc11203211940111f32ae58ff38423189746a2eb1c51d2044ccd9fda5efa99a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "093c8f97108169e7d7a13e171271778ddba39afc2bac00e3712a8912194f2396"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d339356baa08a681fb0fcc9b67068745d890714eb200d03e510244928edba33e"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6f306d73c78626cbb14813705534efeaf1aeef70bed3d8c8f2f8f3154cd5bf68"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2c0912213d8cd40e3e9606b7496ac98f6558dcff8f3b3a65b0ec509525492cec"
     end
   end
 

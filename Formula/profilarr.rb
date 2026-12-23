@@ -1,28 +1,28 @@
 class Profilarr < Formula
   desc "Profilarr from the terminal"
   homepage "https://github.com/seferino-fernandez/profilarr-rs"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-aarch64-apple-darwin.tar.gz"
-      sha256 "e670b0987f438e1451d4b58f8dffd9d2a1e59647323cd3b46711239c44fb7a48"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-aarch64-apple-darwin.tar.gz"
+      sha256 "49fa0c048912dbdca66d8b7cae8d85ae08e100fdf61c2b08c281fcf7bdc85e18"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-x86_64-apple-darwin.tar.gz"
-      sha256 "a2301e7f77af9e3e8bdd35c36fe3dcea0d63fe25ec232286786a12dee207481b"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-x86_64-apple-darwin.tar.gz"
+      sha256 "0d83c6dc96f5440af8ca8604955ce6b78031fabfbafa846c2f9e926ddd648cc0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "014af4ef46dc2e9ac08c3ca6c80e2f7afd0922c9e03fa8d74c5b93f04ff81765"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0bf51480cd4528f6094028516671f0ae9d9d540049fde0717bd12683b6183da9"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.0/profilarr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e92ec1ea1c5293552b6ee6d491c2f50325b4a941ca115efc6e47fce12a47f1bc"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8c4961911c63321e51a0acfe9c10013c8b46c42d49f09019f3947dd65ea17996"
     end
   end
 

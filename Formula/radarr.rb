@@ -1,30 +1,30 @@
 class Radarr < Formula
   desc "Radarr from the terminal"
   homepage "https://github.com/seferino-fernandez/radarr-rs"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.0/radarr-aarch64-apple-darwin.tar.gz"
-      sha256 "df22148dfc4d68ea5bfc010745a681bbf1ad057fab88dc0584c1837fd5132d8b"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-aarch64-apple-darwin.tar.gz"
+      sha256 "12216a07a5b7cfed3778592f9d67fae48716edd62916a9120a070a5f4f9107fd"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.0/radarr-x86_64-apple-darwin.tar.gz"
-      sha256 "9991a7e2284d6071eb13d3b706f2717a0392dcbcc83185b950058c0f9db8fd84"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-x86_64-apple-darwin.tar.gz"
+      sha256 "a76f9a6015643ae630a7aef630d505e6fe8e1c3efaca649c52004c250947c4b3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.0/radarr-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "68ea101673d4bf3e4f56f12fe579adcf33bf47550dfd315f9ac0af9f362eb411"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2e193f1400bda3c144d2a3675aa88bc3ded91c75bd97b967415c8e0157a0d0e9"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.0/radarr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f38793fe4515b0f267e154f441df37ace0d21c9705096d5e3d727e18f5dbc455"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fcf4e6c8e6ffa13fe090e4e46c0e5a81ab45ca1deb5a010648ff75ee2754355f"
     end
   end
 

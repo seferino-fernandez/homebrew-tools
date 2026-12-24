@@ -1,30 +1,30 @@
 class Sonarr < Formula
   desc "Sonarr from the terminal"
   homepage "https://github.com/seferino-fernandez/sonarr-rs"
-  version "0.1.3"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.3/sonarr-aarch64-apple-darwin.tar.gz"
-      sha256 "f8ab18d67ccbfa2ae25b6faf180b85a61cc686354c26c9ea1f38f7b79e5f9ad9"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.2.0/sonarr-aarch64-apple-darwin.tar.gz"
+      sha256 "df8575690b1fe64b9d70a29f8b2674ee9f6281f7616197280ee21c2875e85e1d"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.3/sonarr-x86_64-apple-darwin.tar.gz"
-      sha256 "cc9e34181ce4c989e56869929c5281430219f526ad03cc47867a5009f34d2ed4"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.2.0/sonarr-x86_64-apple-darwin.tar.gz"
+      sha256 "d505d4827e9fdc5adb13a0118f1e9348f8c378b6378dfc9164c52576d3de2fba"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.3/sonarr-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b8b618040b81f243956c9a0a9a4a448803a2e8024f1c0ba4f0f260fb3d759689"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.2.0/sonarr-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f2d14a8a7f91c467c50bc97d561a809f13304df1fe7ecdd463d20e7e294e0ead"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.1.3/sonarr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "470232eabfcaa058154dd2291517498baa94b9507c8e8d41d7b160f414eca8c5"
+      url "https://github.com/seferino-fernandez/sonarr-rs/releases/download/v0.2.0/sonarr-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c6f064a0fa4b7a92ae26b4be06f73fd15dfd30ada61f0c0271b3ba7f3b1b5f34"
     end
   end
 

@@ -1,26 +1,26 @@
 class BazarrMcp < Formula
   desc "MCP server exposing the Bazarr API"
   homepage "https://github.com/seferino-fernandez/bazarr-rs"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.1.0/bazarr-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "e3aa0a4f6f0f9887db0d085c3f3320483d869872c29ea1e140f74a0757607917"
+      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.2.0/bazarr-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "3fefb41884a990105070cc535c7a2bf2686faae3cdcbc9b9d760160d0ca38f51"
     else
-      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.1.0/bazarr-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "7453395f7126ff332f57e930eb97b667192670a483622a7c1e867a6c7c49ce7b"
+      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.2.0/bazarr-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "297a4f20e15f6a4b54a0c53e9fc29f80fe406fe9cf79bf383d383e02d944f5ca"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.1.0/bazarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "09c5afe5201635476ffda58a227c0eacd6ce490e47e0706b7f5ffacc5e808431"
+      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.2.0/bazarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "11d5e418f6d591556b79948e9d7cf2d4e298709d007503977ea50e03e0de37d3"
     else
-      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.1.0/bazarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9d401d1dcebd6ff167fe1b0c1176a547dc6f4889ea5c1b31123270493d33bfb7"
+      url "https://github.com/seferino-fernandez/bazarr-rs/releases/download/v0.2.0/bazarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9c4effe39a6481924e47b1f51ad6dc066b2c02aa56739c7ee15896f3696a1eb3"
     end
   end
 

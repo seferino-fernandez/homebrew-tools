@@ -1,28 +1,28 @@
 class Truenas < Formula
   desc "TrueNAS from the terminal"
   homepage "https://github.com/seferino-fernandez/truenas-rs"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.1.0/truenas-aarch64-apple-darwin.tar.gz"
-      sha256 "29e2ac6440522cb73725977a11ae6c97bcb5746ff3eeee3ae21c44120b1f7e62"
+      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.2.0/truenas-aarch64-apple-darwin.tar.gz"
+      sha256 "211ee57c86f38fe8e8daed14b6b73ffaeedae7947453615c7e3c7ce2f615c224"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.1.0/truenas-x86_64-apple-darwin.tar.gz"
-      sha256 "7d437b06e6f42feb0b1b0b77d9d83c244915361420bc017caafdc98c941bd4e3"
+      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.2.0/truenas-x86_64-apple-darwin.tar.gz"
+      sha256 "417ad79a9958c6bf545b71a7db5b2b31aea97b249076439cf4d2dce924504e4a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.1.0/truenas-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "55acc909f9cb5ef0ed69f42299d5154229443bf3fba39d5035f89a79184c44e6"
+      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.2.0/truenas-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "00dc40bd0db3bea7321f4982043a87c4500fd38f1497548a15a084be27e71f51"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.1.0/truenas-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a5bdbb1100ba1fc8814c3863a1ec4d6a7265ab187738f65366077e9d8f01b318"
+      url "https://github.com/seferino-fernandez/truenas-rs/releases/download/v0.2.0/truenas-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7e9022843befb224bf14f74fde1eeb62f9c69e11cc0b5319b14a60594f9c3723"
     end
   end
 

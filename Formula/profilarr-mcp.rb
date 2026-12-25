@@ -1,28 +1,28 @@
 class ProfilarrMcp < Formula
   desc "MCP server exposing the Profilarr API"
   homepage "https://github.com/seferino-fernandez/profilarr-rs"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "037430cbe1deeda914e186285486131e9290b3bb07196c5785a525e6f68163dd"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.1/profilarr-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "72eb7875284eba18b50eb846c412ac16affbff9346462336559eac8b26121d3c"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "7537ac8d99708deb1a04a0696a6bb7b352fdc541337c6c9de91f74b1b62d9c61"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.1/profilarr-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "b881256e04dc74eef798ecb834928f03d60342af371f001c116799b1a3f87b96"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2d6091096725a7e6344b22fd81b9b97456e5f3d1c2f044322a987ab7b177e116"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.1/profilarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e013bb6ffa57405b024e1462cae21df5b5f992c6ed7ebc151910a417d1dd620c"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "316e84e3943366a57e341c079cb617f86fff4484e00363740ac0378247b86a81"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.1/profilarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "43fe4e4329000699b4e8e90f3196342f56a4eaa85166db375397c5bc0dd7bdc5"
     end
   end
 

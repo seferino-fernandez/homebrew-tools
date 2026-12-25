@@ -1,30 +1,30 @@
 class Prowlarr < Formula
   desc "Prowlarr from the terminal"
   homepage "https://github.com/seferino-fernandez/prowlarr-rs"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.1.1/prowlarr-aarch64-apple-darwin.tar.gz"
-      sha256 "ff0d16134fa4103154588df7eb649fdd670d83d2f15a77b8bd257b4dd695a0ba"
+      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.2.0/prowlarr-aarch64-apple-darwin.tar.gz"
+      sha256 "997d54e884f757bc23da988d7f4611e475e6c816ab5d0602b4af420471d227dd"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.1.1/prowlarr-x86_64-apple-darwin.tar.gz"
-      sha256 "90098526fe1ecd216c02ece9169bf1ac9d3af99a07891ec83472d6e302104fdc"
+      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.2.0/prowlarr-x86_64-apple-darwin.tar.gz"
+      sha256 "f4b594c840ba50e31b53e25ae0a65bdd2007592cd1c0c67fad31b05e41df0386"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.1.1/prowlarr-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "602883db753148f536ed143f9ade872d14e7ca7260043daa81112f443f914b39"
+      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.2.0/prowlarr-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "95c59ffdad0867dbb1da84cfc2bfa679dd6e2c39d2271793d743ae535561b206"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.1.1/prowlarr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2e457e05e5cb3630ed5a53b744abb1885750c93bcab58b1c4f036de2bb828ca0"
+      url "https://github.com/seferino-fernandez/prowlarr-rs/releases/download/v0.2.0/prowlarr-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "277379b65675e3dd209909e29260b339fa7b9796bd236b18cad26c74848ede72"
     end
   end
 

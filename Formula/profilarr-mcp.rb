@@ -1,28 +1,28 @@
 class ProfilarrMcp < Formula
   desc "MCP server exposing the Profilarr API"
   homepage "https://github.com/seferino-fernandez/profilarr-rs"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "a2faf1481fcd31ac05a8d2fa3fe26612740c37136de90d5776a5defcb846f706"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "037430cbe1deeda914e186285486131e9290b3bb07196c5785a525e6f68163dd"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "4dc11203211940111f32ae58ff38423189746a2eb1c51d2044ccd9fda5efa99a"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "7537ac8d99708deb1a04a0696a6bb7b352fdc541337c6c9de91f74b1b62d9c61"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d339356baa08a681fb0fcc9b67068745d890714eb200d03e510244928edba33e"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2d6091096725a7e6344b22fd81b9b97456e5f3d1c2f044322a987ab7b177e116"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.1.1/profilarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2c0912213d8cd40e3e9606b7496ac98f6558dcff8f3b3a65b0ec509525492cec"
+      url "https://github.com/seferino-fernandez/profilarr-rs/releases/download/v0.2.0/profilarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "316e84e3943366a57e341c079cb617f86fff4484e00363740ac0378247b86a81"
     end
   end
 

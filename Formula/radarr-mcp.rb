@@ -1,30 +1,30 @@
 class RadarrMcp < Formula
   desc "MCP server exposing the Radarr API"
   homepage "https://github.com/seferino-fernandez/radarr-rs"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "8e82c64f522cb19c81de51910518af8048a5052182f6309beb9573c49c904a7a"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.2.0/radarr-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "83f10af873e821330ee9e5c76eb20bf545bbaab3e6b2ae6646d0624e6082e55e"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "cceba4d88b930c563d4d0b6beb8ee8c462bec31c965e3409e0c5615d89535886"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.2.0/radarr-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "3549fe0971cd725d7b39f633d0df86f192a2dab92b7737ea7b1867d7d4b5a036"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "90d29f1a615de99444cd4cb3ebeb1c983c64e9eb975cb5fb933aa8120d799d0c"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.2.0/radarr-mcp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "84b1b2ed6f8f51944d2cbe0da470f3a70ad42ea30eb491d207746ca9796663f5"
     end
 
     on_intel do
-      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.1.1/radarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1f07e438f41240c2a24a19d665443e3326ca87683e69921db996283b9d1c6706"
+      url "https://github.com/seferino-fernandez/radarr-rs/releases/download/v0.2.0/radarr-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cab22f47283c701fe5e3531f79105d3d40f42e3dbe6a68622254d096b8ba4a19"
     end
   end
 

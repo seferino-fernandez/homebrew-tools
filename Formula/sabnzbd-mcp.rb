@@ -1,28 +1,28 @@
 class SabnzbdMcp < Formula
   desc "MCP server exposing the SABnzbd API"
   homepage "https://github.com/seferino-fernandez/sabnzbd-rs"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "fc5d2ff908d51cd722b088ce7ffb824e1020e9689c40e5ca81b01b64589dd8cc"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.4.0/sabnzbd-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "19e9e5a9abf32f6f0a51f9760d36d0d988444124bbff66d359e5a28e1cbdc678"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "93cb5c56e570fdf48f9a7f7e63ea293961d7361bf61b30c440bd7f8334066692"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.4.0/sabnzbd-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "6fb2f95493d040d7515b21a784d7b3ba82c2a9e4cf5972b76ca77389ce58657f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-mcp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a04f757c8be9a1f433c2596bfa90c270ce1295576eae8da11d058ebc00d20331"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.4.0/sabnzbd-mcp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5dad5c464760076d0fc7346d84e0f48d3d39e904c7c7884d649aaaad594b79fa"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-mcp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "576618287b8c9e462df9835676d8acf3d1ac29809fae63db7901bf1c2e3e06e5"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.4.0/sabnzbd-mcp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "86d15837b572dbb5caaf385f19569b3fa1b77611dc121b19b1243b774af41b56"
     end
   end
 

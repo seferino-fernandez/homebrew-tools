@@ -1,28 +1,28 @@
 class Sabnzbd < Formula
   desc "SABnzbd from the terminal"
   homepage "https://github.com/seferino-fernandez/sabnzbd-rs"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.0/sabnzbd-aarch64-apple-darwin.tar.gz"
-      sha256 "01a0f42c17ff0412b96c935eae0161fce5ef889f663ee4e2ab772fcdedc698c8"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-aarch64-apple-darwin.tar.gz"
+      sha256 "3f653aefda555deded9782562e0802a1652189ff54a9ae8019fa1e8d486649f4"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.0/sabnzbd-x86_64-apple-darwin.tar.gz"
-      sha256 "480a7376b05ea5875ee2a3b108e1c988b932f70825eb7000d9f352f93ada5c04"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-x86_64-apple-darwin.tar.gz"
+      sha256 "b11292b361402c62f8109d56deb1774d45d3dc371db2d17715d5d649ade9676b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.0/sabnzbd-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "10c63e3001962b45410da4959d8db4ab5c32db530cbd32cca92b9575b700ad36"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "96d3bc44a7eeaa0baea178d5ed7760f91b08fd3584ee640274d07487e9b33f0e"
     end
     on_intel do
-      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.0/sabnzbd-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a31bf640f0d206899a4fa5831f10e2bf40edcdec67127937f63f625295f2bd49"
+      url "https://github.com/seferino-fernandez/sabnzbd-rs/releases/download/v0.3.1/sabnzbd-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "05e15c9bac03f85dd01062cb3a0db0317388211b5e930e558c20611ab12dfabf"
     end
   end
 
